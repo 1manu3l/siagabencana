@@ -1,0 +1,1 @@
+{ "name": "SiagaBencana.Data", "rootNamespace": "SiagaBencana.Data", "references": ["SiagaBencana.Core"], "includePlatforms": [], "excludePlatforms": [], "allowUnsafeCode": false, "autoReferenced": true }

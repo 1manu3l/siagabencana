@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "npc_id": 1,
+      "type": "dewasa",
+      "speed_modifier": 1.0,
+      "rescue_points": 50
+    },
+    {
+      "npc_id": 2,
+      "type": "anak",
+      "speed_modifier": 0.8,
+      "rescue_points": 100
+    },
+    {
+      "npc_id": 3,
+      "type": "lansia",
+      "speed_modifier": 0.6,
+      "rescue_points": 100
+    },
+    {
+      "npc_id": 4,
+      "type": "ibu_hamil",
+      "speed_modifier": 0.7,
+      "rescue_points": 120
+    },
+    {
+      "npc_id": 5,
+      "type": "kursi_roda",
+      "speed_modifier": 0.5,
+      "rescue_points": 120
+    }
+  ]
+}

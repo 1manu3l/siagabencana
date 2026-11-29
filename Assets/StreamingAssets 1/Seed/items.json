@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "item_id": 1,
+      "name": "Air minum",
+      "weight": 2,
+      "category": "esensial",
+      "score_value": 10,
+      "educational_note": "Kebutuhan dasar bertahan hidup."
+    },
+    {
+      "item_id": 2,
+      "name": "Senter",
+      "weight": 1,
+      "category": "esensial",
+      "score_value": 10,
+      "educational_note": "Penerangan saat listrik padam."
+    },
+    {
+      "item_id": 3,
+      "name": "Kotak P3K",
+      "weight": 2,
+      "category": "esensial",
+      "score_value": 10,
+      "educational_note": "Pertolongan pertama pada luka."
+    },
+    {
+      "item_id": 4,
+      "name": "Peluit",
+      "weight": 1,
+      "category": "esensial",
+      "score_value": 8,
+      "educational_note": "Memberi tanda saat terjebak."
+    },
+    {
+      "item_id": 5,
+      "name": "Radio portabel",
+      "weight": 1,
+      "category": "esensial",
+      "score_value": 8,
+      "educational_note": "Informasi saat jaringan terganggu."
+    },
+    {
+      "item_id": 6,
+      "name": "Masker N95",
+      "weight": 1,
+      "category": "berguna",
+      "score_value": 6,
+      "educational_note": "Penting terutama saat abu vulkanik."
+    },
+    {
+      "item_id": 7,
+      "name": "Powerbank",
+      "weight": 1,
+      "category": "berguna",
+      "score_value": 5,
+      "educational_note": "Menjaga ponsel tetap hidup."
+    },
+    {
+      "item_id": 8,
+      "name": "Dokumen penting (kedap air)",
+      "weight": 1,
+      "category": "berguna",
+      "score_value": 5,
+      "educational_note": "Mempermudah pemulihan pascabencana."
+    },
+    {
+      "item_id": 9,
+      "name": "Makanan ringan",
+      "weight": 1,
+      "category": "berguna",
+      "score_value": 4,
+      "educational_note": "Energi tambahan."
+    },
+    {
+      "item_id": 10,
+      "name": "Jas hujan",
+      "weight": 1,
+      "category": "berguna",
+      "score_value": 4,
+      "educational_note": "Perlindungan saat hujan/banjir."
+    },
+    {
+      "item_id": 11,
+      "name": "Obat pribadi",
+      "weight": 1,
+      "category": "berguna",
+      "score_value": 5,
+      "educational_note": "Kebutuhan kesehatan pribadi."
+    },
+    {
+      "item_id": 12,
+      "name": "TV kecil",
+      "weight": 4,
+      "category": "pengecoh",
+      "score_value": -8,
+      "educational_note": "Berat dan tidak penting untuk keselamatan."
+    },
+    {
+      "item_id": 13,
+      "name": "Laptop",
+      "weight": 3,
+      "category": "pengecoh",
+      "score_value": -5,
+      "educational_note": "Menambah beban; data dapat dicadangkan di awan."
+    },
+    {
+      "item_id": 14,
+      "name": "Koper pakaian besar",
+      "weight": 5,
+      "category": "pengecoh",
+      "score_value": -8,
+      "educational_note": "Memperlambat evakuasi."
+    },
+    {
+      "item_id": 15,
+      "name": "Perhiasan",
+      "weight": 1,
+      "category": "pengecoh",
+      "score_value": -3,
+      "educational_note": "Tidak membantu keselamatan."
+    },
+    {
+      "item_id": 16,
+      "name": "Konsol game",
+      "weight": 2,
+      "category": "pengecoh",
+      "score_value": -5,
+      "educational_note": "Tidak diperlukan saat evakuasi."
+    }
+  ]
+}

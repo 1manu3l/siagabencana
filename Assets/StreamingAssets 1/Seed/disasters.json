@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "disaster_id": 1,
+      "name": "Gempa",
+      "description": "Gempa bumi: guncangan, benda jatuh, dan aftershock."
+    },
+    {
+      "disaster_id": 2,
+      "name": "Banjir",
+      "description": "Banjir: air naik bertahap, arus, dan bahaya listrik."
+    },
+    {
+      "disaster_id": 3,
+      "name": "Erupsi",
+      "description": "Erupsi gunung api (stretch, belum tersedia)."
+    },
+    {
+      "disaster_id": 4,
+      "name": "Tsunami",
+      "description": "Tsunami (di luar lingkup MVP)."
+    }
+  ]
+}

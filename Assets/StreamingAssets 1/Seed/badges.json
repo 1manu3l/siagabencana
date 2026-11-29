@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "badge_id": 1,
+      "name": "Siaga Gempa",
+      "description": "Menyelesaikan seluruh level Chapter 1.",
+      "requirement": "Menyelesaikan seluruh level pada chapter terkait"
+    },
+    {
+      "badge_id": 2,
+      "name": "Siaga Banjir",
+      "description": "Menyelesaikan seluruh level Chapter 2.",
+      "requirement": "Menyelesaikan seluruh level pada chapter terkait"
+    },
+    {
+      "badge_id": 3,
+      "name": "Siaga Gunung Api",
+      "description": "Menyelesaikan seluruh level Chapter 3 (stretch).",
+      "requirement": "Menyelesaikan seluruh level pada chapter terkait"
+    },
+    {
+      "badge_id": 4,
+      "name": "Tas Sempurna",
+      "description": "Bawa semua item esensial tanpa pengecoh.",
+      "requirement": "Membawa semua item esensial tanpa pengecoh dalam satu level"
+    },
+    {
+      "badge_id": 5,
+      "name": "Penolong",
+      "description": "Selamatkan semua NPC pada 3 level.",
+      "requirement": "Menyelamatkan semua NPC pada 3 level"
+    },
+    {
+      "badge_id": 6,
+      "name": "Tenang Dalam Tekanan",
+      "description": "Selesaikan level dengan panik di bawah 30%.",
+      "requirement": "Menyelesaikan level dengan tingkat panik di bawah 30%"
+    },
+    {
+      "badge_id": 7,
+      "name": "Duta Siaga Bencana",
+      "description": "3 bintang di seluruh level.",
+      "requirement": "Meraih 3 bintang di seluruh level"
+    }
+  ]
+}

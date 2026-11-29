@@ -1,0 +1,844 @@
+{
+  "items": [
+    {
+      "option_id": 1,
+      "decision_id": 1,
+      "option_text": "Berlari keluar rumah segera",
+      "is_correct": 0,
+      "hp_effect": -20,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Berlari saat guncangan berisiko tertimpa genteng atau material. Lindungi diri dulu dan keluar setelah guncangan berhenti."
+    },
+    {
+      "option_id": 2,
+      "decision_id": 1,
+      "option_text": "Merunduk dan berlindung di bawah meja kokoh",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Benar! Drop, Cover, Hold On melindungi kepala dan tubuh dari benda jatuh."
+    },
+    {
+      "option_id": 3,
+      "decision_id": 1,
+      "option_text": "Berdiri di ambang pintu",
+      "is_correct": 0,
+      "hp_effect": -12,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Ambang pintu bukan tempat teraman pada bangunan modern. Meja kokoh lebih baik."
+    },
+    {
+      "option_id": 4,
+      "decision_id": 1,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 5,
+      "decision_id": 2,
+      "option_text": "Langsung keluar rumah",
+      "is_correct": 0,
+      "hp_effect": -8,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Listrik dan gas yang menyala dapat memicu korsleting atau kebakaran. Matikan dulu bila aman dan cepat."
+    },
+    {
+      "option_id": 6,
+      "decision_id": 2,
+      "option_text": "Matikan listrik/gas bila aman, lalu keluar",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Benar! Mematikan sumber api dan listrik mencegah kebakaran susulan."
+    },
+    {
+      "option_id": 7,
+      "decision_id": 2,
+      "option_text": "Tetap di dalam menunggu bantuan",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -8,
+      "score_effect": 0,
+      "feedback_text": "Bangunan bisa tidak stabil saat aftershock. Menuju titik kumpul terbuka lebih aman."
+    },
+    {
+      "option_id": 8,
+      "decision_id": 2,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 9,
+      "decision_id": 3,
+      "option_text": "Mengambil barang berharga dulu",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Barang bisa diganti, nyawa tidak. Menunda penyelamatan orang yang rentan berbahaya."
+    },
+    {
+      "option_id": 10,
+      "decision_id": 3,
+      "option_text": "Menenangkan dan menggandeng adik menuju titik kumpul",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Benar! Anak kecil perlu didampingi karena mudah panik dan terpisah."
+    },
+    {
+      "option_id": 11,
+      "decision_id": 3,
+      "option_text": "Menyuruh adik menyusul sendiri",
+      "is_correct": 0,
+      "hp_effect": -12,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Anak-anak mudah panik dan tersesat. Dampingi, jangan ditinggal."
+    },
+    {
+      "option_id": 12,
+      "decision_id": 3,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 13,
+      "decision_id": 4,
+      "option_text": "Berlindung di bawah meja dan lindungi kepala",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Benar! Meja kokoh melindungi dari benda jatuh. Jauhi jendela kaca."
+    },
+    {
+      "option_id": 14,
+      "decision_id": 4,
+      "option_text": "Lari keluar kelas",
+      "is_correct": 0,
+      "hp_effect": -18,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Berlari saat guncangan berbahaya: risiko jatuh dan tertimpa."
+    },
+    {
+      "option_id": 15,
+      "decision_id": 4,
+      "option_text": "Berdiri dekat jendela agar bisa melihat keadaan",
+      "is_correct": 0,
+      "hp_effect": -20,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Kaca pecah bisa melukai parah. Jauhi jendela saat gempa."
+    },
+    {
+      "option_id": 16,
+      "decision_id": 4,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 17,
+      "decision_id": 5,
+      "option_text": "Ikut berdesakan agar cepat keluar",
+      "is_correct": 0,
+      "hp_effect": -12,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Berdesakan menimbulkan cedera. Evakuasi harus tertib."
+    },
+    {
+      "option_id": 18,
+      "decision_id": 5,
+      "option_text": "Ajak teman berbaris tertib, lindungi kepala dengan tas, menuju lapangan",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Benar! Evakuasi tertib dengan melindungi kepala mengurangi risiko cedera."
+    },
+    {
+      "option_id": 19,
+      "decision_id": 5,
+      "option_text": "Diam di kelas menunggu guru",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -8,
+      "score_effect": 0,
+      "feedback_text": "Gedung dapat rusak oleh gempa susulan. Menuju titik kumpul terbuka lebih aman."
+    },
+    {
+      "option_id": 20,
+      "decision_id": 5,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 21,
+      "decision_id": 6,
+      "option_text": "Meninggalkannya, menyelamatkan diri sendiri",
+      "is_correct": 0,
+      "hp_effect": -5,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Kepedulian pada sesama penting. Tinggalkan hanya bila kondisi benar-benar tidak aman, dan segera panggil bantuan."
+    },
+    {
+      "option_id": 22,
+      "decision_id": 6,
+      "option_text": "Menenangkannya, membantu berjalan, dan memanggil guru/petugas",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Benar! Bantu dengan aman dan minta bantuan orang dewasa."
+    },
+    {
+      "option_id": 23,
+      "decision_id": 6,
+      "option_text": "Mengangkatnya sekuat tenaga sendirian",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -8,
+      "score_effect": 0,
+      "feedback_text": "Memindahkan korban tanpa teknik dapat memperparah cedera. Minta bantuan."
+    },
+    {
+      "option_id": 24,
+      "decision_id": 6,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 25,
+      "decision_id": 7,
+      "option_text": "Berlari ke pintu keluar bersama kerumunan",
+      "is_correct": 0,
+      "hp_effect": -20,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Berlari di tengah guncangan dan kerumunan sangat berisiko. Lindungi diri dulu."
+    },
+    {
+      "option_id": 26,
+      "decision_id": 7,
+      "option_text": "Menjauh dari kaca dan rak, merunduk, lindungi kepala",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Benar! Jauhi kaca dan rak tinggi, lindungi kepala dan leher."
+    },
+    {
+      "option_id": 27,
+      "decision_id": 7,
+      "option_text": "Naik eskalator agar cepat keluar",
+      "is_correct": 0,
+      "hp_effect": -18,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Eskalator berbahaya saat gempa: bisa berhenti mendadak."
+    },
+    {
+      "option_id": 28,
+      "decision_id": 7,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 29,
+      "decision_id": 8,
+      "option_text": "Ikut kerumunan ke pintu utama",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Kerumunan dapat menjebak. Pilih jalur yang jelas dan aman."
+    },
+    {
+      "option_id": 30,
+      "decision_id": 8,
+      "option_text": "Gunakan pintu darurat samping yang lebih lengang",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Benar! Kenali jalur evakuasi alternatif dan ikuti rambu."
+    },
+    {
+      "option_id": 31,
+      "decision_id": 8,
+      "option_text": "Bersembunyi di dalam toko",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Bangunan dapat runtuh saat gempa susulan. Menuju area terbuka lebih aman."
+    },
+    {
+      "option_id": 32,
+      "decision_id": 8,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 33,
+      "decision_id": 9,
+      "option_text": "Menyelamatkan diri dulu",
+      "is_correct": 0,
+      "hp_effect": -5,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Kelompok rentan perlu didahulukan bila kondisi memungkinkan."
+    },
+    {
+      "option_id": 34,
+      "decision_id": 9,
+      "option_text": "Mengajak anak, membantu lansia, dan memanggil orang dewasa lain membantu",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Benar! Dahulukan kelompok rentan dan ajak orang lain membantu."
+    },
+    {
+      "option_id": 35,
+      "decision_id": 9,
+      "option_text": "Membawa barang belanjaan terlebih dahulu",
+      "is_correct": 0,
+      "hp_effect": -12,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Barang tidak penting saat evakuasi. Fokus pada keselamatan manusia."
+    },
+    {
+      "option_id": 36,
+      "decision_id": 9,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 37,
+      "decision_id": 10,
+      "option_text": "Berlindung di bawah meja, jauhi jendela",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Benar! Lindungi kepala dan jauhi kaca."
+    },
+    {
+      "option_id": 38,
+      "decision_id": 10,
+      "option_text": "Berlari ke lift",
+      "is_correct": 0,
+      "hp_effect": -18,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Lift berbahaya saat gempa; dapat berhenti atau terjebak."
+    },
+    {
+      "option_id": 39,
+      "decision_id": 10,
+      "option_text": "Berlari ke balkon",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Balkon dan tepi gedung rentan roboh atau terjatuh."
+    },
+    {
+      "option_id": 40,
+      "decision_id": 10,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 41,
+      "decision_id": 11,
+      "option_text": "Naik lift karena lebih cepat",
+      "is_correct": 0,
+      "hp_effect": -25,
+      "time_effect": -15,
+      "score_effect": 0,
+      "feedback_text": "Lift bisa berhenti atau terjebak. Gunakan tangga darurat."
+    },
+    {
+      "option_id": 42,
+      "decision_id": 11,
+      "option_text": "Memakai tangga darurat",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -2,
+      "score_effect": 0,
+      "feedback_text": "Benar! Tangga darurat adalah jalur evakuasi vertikal yang aman."
+    },
+    {
+      "option_id": 43,
+      "decision_id": 11,
+      "option_text": "Menunggu di lantai",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Menunggu terlalu lama berisiko saat gempa susulan."
+    },
+    {
+      "option_id": 44,
+      "decision_id": 11,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 45,
+      "decision_id": 12,
+      "option_text": "Menyuruhnya naik lift sendirian",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Lift tidak boleh dipakai saat gempa."
+    },
+    {
+      "option_id": 46,
+      "decision_id": 12,
+      "option_text": "Menemaninya di area tunggu aman dan melapor ke petugas evakuasi",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Benar! Lapor ke petugas agar dibantu dengan alat dan teknik yang tepat. (perlu verifikasi pedoman BNPB penyandang disabilitas)"
+    },
+    {
+      "option_id": 47,
+      "decision_id": 12,
+      "option_text": "Menggendongnya sendiri di tangga",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tanpa teknik dan alat yang tepat berisiko jatuh dan cedera."
+    },
+    {
+      "option_id": 48,
+      "decision_id": 12,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 49,
+      "decision_id": 13,
+      "option_text": "Mengambil barang elektronik dulu",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Membuang waktu dan berisiko tersengat listrik."
+    },
+    {
+      "option_id": 50,
+      "decision_id": 13,
+      "option_text": "Mematikan listrik dari MCB lalu naik ke tempat tinggi",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Benar! Matikan listrik bila aman, lalu menuju tempat tinggi."
+    },
+    {
+      "option_id": 51,
+      "decision_id": 13,
+      "option_text": "Menerobos arus ke jalan",
+      "is_correct": 0,
+      "hp_effect": -25,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Arus dan kabel listrik sangat berbahaya. Jangan menerobos arus."
+    },
+    {
+      "option_id": 52,
+      "decision_id": 13,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 53,
+      "decision_id": 14,
+      "option_text": "Menyeberang arus deras agar lebih cepat",
+      "is_correct": 0,
+      "hp_effect": -25,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Arus setinggi lutut saja bisa menjatuhkan orang dewasa."
+    },
+    {
+      "option_id": 54,
+      "decision_id": 14,
+      "option_text": "Memutar lewat jalur yang lebih tinggi",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -8,
+      "score_effect": 0,
+      "feedback_text": "Benar! Hindari arus deras meski lebih jauh."
+    },
+    {
+      "option_id": 55,
+      "decision_id": 14,
+      "option_text": "Menunggu di tempat sampai air surut",
+      "is_correct": 0,
+      "hp_effect": -12,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Air bisa terus naik. Menuju tempat tinggi lebih aman."
+    },
+    {
+      "option_id": 56,
+      "decision_id": 14,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 57,
+      "decision_id": 15,
+      "option_text": "Membantu dan menuntunnya ke jalur lebih tinggi",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Benar! Kelompok rentan perlu didampingi."
+    },
+    {
+      "option_id": 58,
+      "decision_id": 15,
+      "option_text": "Mengabaikan karena waktu terbatas",
+      "is_correct": 0,
+      "hp_effect": -5,
+      "time_effect": 0,
+      "score_effect": 0,
+      "feedback_text": "Bantu bila aman, atau minta tolong warga lain."
+    },
+    {
+      "option_id": 59,
+      "decision_id": 15,
+      "option_text": "Menyuruhnya berjalan sendiri melewati arus",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Lansia berisiko terseret arus."
+    },
+    {
+      "option_id": 60,
+      "decision_id": 15,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 61,
+      "decision_id": 16,
+      "option_text": "Menerobos genangan menuju seberang jalan",
+      "is_correct": 0,
+      "hp_effect": -18,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Genangan dapat menyembunyikan lubang, arus, dan kabel."
+    },
+    {
+      "option_id": 62,
+      "decision_id": 16,
+      "option_text": "Mencari tempat tinggi dan hindari genangan",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Benar! Menuju tempat tinggi adalah langkah aman."
+    },
+    {
+      "option_id": 63,
+      "decision_id": 16,
+      "option_text": "Berdiam di tepi jalan",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Air terus naik; jangan menunggu."
+    },
+    {
+      "option_id": 64,
+      "decision_id": 16,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 65,
+      "decision_id": 17,
+      "option_text": "Melewati kabel dengan hati-hati",
+      "is_correct": 0,
+      "hp_effect": -30,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Kabel bertegangan di air sangat mematikan. Jauhi dan laporkan."
+    },
+    {
+      "option_id": 66,
+      "decision_id": 17,
+      "option_text": "Menjauh dan mencari jalur lain",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Benar! Jauhi kabel dan air di sekitarnya, laporkan ke petugas."
+    },
+    {
+      "option_id": 67,
+      "decision_id": 17,
+      "option_text": "Memindahkan kabel dengan kayu",
+      "is_correct": 0,
+      "hp_effect": -25,
+      "time_effect": -8,
+      "score_effect": 0,
+      "feedback_text": "Jangan menyentuh atau memindahkan kabel listrik."
+    },
+    {
+      "option_id": 68,
+      "decision_id": 17,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 69,
+      "decision_id": 18,
+      "option_text": "Tetap di dalam mobil menunggu air surut",
+      "is_correct": 0,
+      "hp_effect": -18,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Mobil dapat terseret. Tinggalkan kendaraan menuju tempat tinggi."
+    },
+    {
+      "option_id": 70,
+      "decision_id": 18,
+      "option_text": "Ajak penumpang keluar dan menuju tempat tinggi",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Benar! Tinggalkan kendaraan terendam bila air terus naik."
+    },
+    {
+      "option_id": 71,
+      "decision_id": 18,
+      "option_text": "Mencoba menyalakan mesin berulang kali",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Memperburuk situasi dan membuang waktu."
+    },
+    {
+      "option_id": 72,
+      "decision_id": 18,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 73,
+      "decision_id": 19,
+      "option_text": "Berjalan dalam gelap tanpa penerangan",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Tanpa penerangan kamu sulit melihat bahaya. Siapkan senter."
+    },
+    {
+      "option_id": 74,
+      "decision_id": 19,
+      "option_text": "Menyalakan senter, matikan listrik, menuju tempat tinggi",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Benar! Penerangan membantu mengenali bahaya."
+    },
+    {
+      "option_id": 75,
+      "decision_id": 19,
+      "option_text": "Menunggu pagi di rumah",
+      "is_correct": 0,
+      "hp_effect": -18,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Air terus naik. Segera evakuasi."
+    },
+    {
+      "option_id": 76,
+      "decision_id": 19,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 77,
+      "decision_id": 20,
+      "option_text": "Menyeberang cepat",
+      "is_correct": 0,
+      "hp_effect": -25,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Arus tak terlihat di malam hari makin berbahaya."
+    },
+    {
+      "option_id": 78,
+      "decision_id": 20,
+      "option_text": "Menghindari arus dan ikuti jalur lebih tinggi",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -8,
+      "score_effect": 0,
+      "feedback_text": "Benar! Hindari arus meski lebih lama."
+    },
+    {
+      "option_id": 79,
+      "decision_id": 20,
+      "option_text": "Berenang melawan arus",
+      "is_correct": 0,
+      "hp_effect": -30,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Sangat berbahaya."
+    },
+    {
+      "option_id": 80,
+      "decision_id": 20,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    },
+    {
+      "option_id": 81,
+      "decision_id": 21,
+      "option_text": "Teriak tanpa henti",
+      "is_correct": 0,
+      "hp_effect": -5,
+      "time_effect": -5,
+      "score_effect": 0,
+      "feedback_text": "Menguras tenaga."
+    },
+    {
+      "option_id": 82,
+      "decision_id": 21,
+      "option_text": "Gunakan peluit/radio dan sampaikan lokasi ke petugas bila ada sinyal",
+      "is_correct": 1,
+      "hp_effect": 0,
+      "time_effect": -3,
+      "score_effect": 0,
+      "feedback_text": "Benar! Peluit dan radio membantu komunikasi. (perlu verifikasi nomor darurat resmi)"
+    },
+    {
+      "option_id": 83,
+      "decision_id": 21,
+      "option_text": "Menunggu tanpa memberi tanda",
+      "is_correct": 0,
+      "hp_effect": -10,
+      "time_effect": -8,
+      "score_effect": 0,
+      "feedback_text": "Beri tanda agar petugas menemukanmu."
+    },
+    {
+      "option_id": 84,
+      "decision_id": 21,
+      "option_text": "(Tidak bertindak)",
+      "is_correct": 0,
+      "hp_effect": -15,
+      "time_effect": -10,
+      "score_effect": 0,
+      "feedback_text": "Tidak mengambil keputusan membuat kamu kehilangan waktu berharga dan terpapar bahaya. Latih respons cepat: merunduk, berlindung, bertahan."
+    }
+  ]
+}

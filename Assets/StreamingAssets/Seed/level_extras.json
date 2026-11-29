@@ -1,0 +1,110 @@
+{
+  "items": [
+    {
+      "level_id": 1,
+      "title": "Level 1: Rumah Sendiri",
+      "situation": "Pagi hari di rumahmu. Gempa bumi akan terjadi sebentar lagi.",
+      "location": "Rumah tinggal, Manado",
+      "goal": "Berlindung, matikan listrik/gas, ajak adikmu, dan menuju lapangan terbuka.",
+      "intro_delay_sec": 14,
+      "aftershock_at_sec": [
+        62
+      ],
+      "quake_duration_sec": 28,
+      "night": 0,
+      "rain": 0,
+      "flood_rise_sec": 0,
+      "flood_peak_m": 0
+    },
+    {
+      "level_id": 2,
+      "title": "Level 2: Ruang Kelas",
+      "situation": "Pelajaran sedang berlangsung ketika gempa terjadi.",
+      "location": "Sekolah",
+      "goal": "Berlindung di bawah meja, evakuasi tertib, dan bantu temanmu.",
+      "intro_delay_sec": 6,
+      "aftershock_at_sec": [
+        75
+      ],
+      "quake_duration_sec": 28,
+      "night": 0,
+      "rain": 0,
+      "flood_rise_sec": 0,
+      "flood_peak_m": 0
+    },
+    {
+      "level_id": 3,
+      "title": "Level 3: Pusat Perbelanjaan",
+      "situation": "Pusat perbelanjaan ramai dikunjungi saat gempa terjadi.",
+      "location": "Pusat perbelanjaan",
+      "goal": "Hindari kaca dan rak, pilih jalur aman, bantu kelompok rentan.",
+      "intro_delay_sec": 6,
+      "aftershock_at_sec": [
+        90
+      ],
+      "quake_duration_sec": 30,
+      "night": 0,
+      "rain": 0,
+      "flood_rise_sec": 0,
+      "flood_peak_m": 0
+    },
+    {
+      "level_id": 4,
+      "title": "Level 4: Gedung Bertingkat",
+      "situation": "Kamu berada di lantai dua gedung perkantoran.",
+      "location": "Gedung perkantoran",
+      "goal": "Jangan pakai lift, turun lewat tangga darurat, menuju titik kumpul.",
+      "intro_delay_sec": 6,
+      "aftershock_at_sec": [
+        100
+      ],
+      "quake_duration_sec": 30,
+      "night": 0,
+      "rain": 0,
+      "flood_rise_sec": 0,
+      "flood_peak_m": 0
+    },
+    {
+      "level_id": 5,
+      "title": "Level 5: Perkampungan Tepi Sungai",
+      "situation": "Hujan deras sejak semalam. Sungai meluap.",
+      "location": "Kampung tepi sungai, Sulawesi Utara",
+      "goal": "Matikan listrik, naik ke tempat tinggi, hindari arus, bantu tetangga.",
+      "intro_delay_sec": 8,
+      "aftershock_at_sec": [],
+      "quake_duration_sec": 0,
+      "night": 0,
+      "rain": 1,
+      "flood_rise_sec": 150,
+      "flood_peak_m": 1.5
+    },
+    {
+      "level_id": 6,
+      "title": "Level 6: Jalan Kota Saat Hujan Deras",
+      "situation": "Hujan lebat membuat jalan kota tergenang.",
+      "location": "Jalan kota",
+      "goal": "Hindari kabel dan arus, tinggalkan kendaraan terendam, menuju tempat tinggi.",
+      "intro_delay_sec": 6,
+      "aftershock_at_sec": [],
+      "quake_duration_sec": 0,
+      "night": 0,
+      "rain": 1,
+      "flood_rise_sec": 170,
+      "flood_peak_m": 1.4
+    },
+    {
+      "level_id": 7,
+      "title": "Level 7: Evakuasi Malam Hari",
+      "situation": "Malam hari. Listrik padam dan air naik.",
+      "location": "Kampung tepi sungai",
+      "goal": "Gunakan senter, beri tanda dengan peluit/radio, hindari arus.",
+      "intro_delay_sec": 6,
+      "aftershock_at_sec": [],
+      "quake_duration_sec": 0,
+      "night": 1,
+      "rain": 1,
+      "flood_rise_sec": 200,
+      "flood_peak_m": 1.5
+    }
+  ]
+}

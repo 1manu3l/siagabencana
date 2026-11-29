@@ -1,0 +1,151 @@
+{
+  "items": [
+    {
+      "decision_id": 1,
+      "level_id": 1,
+      "scenario_text": "Guncangan mulai terasa kuat di rumahmu. Apa yang kamu lakukan?",
+      "trigger_type": "kejadian",
+      "trigger_value": "gempa_mulai"
+    },
+    {
+      "decision_id": 2,
+      "level_id": 1,
+      "scenario_text": "Guncangan berhenti. Listrik dan kompor gas masih menyala.",
+      "trigger_type": "kejadian",
+      "trigger_value": "gempa_berhenti"
+    },
+    {
+      "decision_id": 3,
+      "level_id": 1,
+      "scenario_text": "Adikmu menangis di kamar. Waktu terbatas dan ada barang berharga di dekatmu.",
+      "trigger_type": "lokasi",
+      "trigger_value": "kamar_anak"
+    },
+    {
+      "decision_id": 4,
+      "level_id": 2,
+      "scenario_text": "Gempa mengguncang ruang kelas. Lampu bergoyang dan kaca jendela bergetar.",
+      "trigger_type": "kejadian",
+      "trigger_value": "gempa_mulai"
+    },
+    {
+      "decision_id": 5,
+      "level_id": 2,
+      "scenario_text": "Guncangan berhenti. Teman-temanmu panik dan mulai berdesakan di pintu.",
+      "trigger_type": "kejadian",
+      "trigger_value": "gempa_berhenti"
+    },
+    {
+      "decision_id": 6,
+      "level_id": 2,
+      "scenario_text": "Seorang teman terluka akibat lampu jatuh dan tidak bisa berdiri.",
+      "trigger_type": "lokasi",
+      "trigger_value": "teman_cedera"
+    },
+    {
+      "decision_id": 7,
+      "level_id": 3,
+      "scenario_text": "Gempa terjadi di pusat perbelanjaan. Rak berayun dan kaca etalase bergetar.",
+      "trigger_type": "kejadian",
+      "trigger_value": "gempa_mulai"
+    },
+    {
+      "decision_id": 8,
+      "level_id": 3,
+      "scenario_text": "Kerumunan menuju pintu utama yang tampak padat dan tertutup reruntuhan.",
+      "trigger_type": "lokasi",
+      "trigger_value": "kerumunan_pintu_utama"
+    },
+    {
+      "decision_id": 9,
+      "level_id": 3,
+      "scenario_text": "Seorang anak menangis sendirian dan seorang lansia kesulitan berjalan melewati puing.",
+      "trigger_type": "lokasi",
+      "trigger_value": "lorong_lansia"
+    },
+    {
+      "decision_id": 10,
+      "level_id": 4,
+      "scenario_text": "Gempa mengguncang gedung bertingkat tempatmu berada di lantai dua.",
+      "trigger_type": "kejadian",
+      "trigger_value": "gempa_mulai"
+    },
+    {
+      "decision_id": 11,
+      "level_id": 4,
+      "scenario_text": "Listrik padam. Lift tampak menyala sebentar dan banyak orang menunggu di depannya.",
+      "trigger_type": "lokasi",
+      "trigger_value": "area_lift"
+    },
+    {
+      "decision_id": 12,
+      "level_id": 4,
+      "scenario_text": "Seorang pengguna kursi roda tidak bisa menuruni tangga.",
+      "trigger_type": "lokasi",
+      "trigger_value": "area_tunggu"
+    },
+    {
+      "decision_id": 13,
+      "level_id": 5,
+      "scenario_text": "Air mulai masuk rumah dan listrik masih menyala.",
+      "trigger_type": "kejadian",
+      "trigger_value": "air_masuk"
+    },
+    {
+      "decision_id": 14,
+      "level_id": 5,
+      "scenario_text": "Arus deras mengalir di jalan menuju bukit. Ada jalur memutar yang lebih tinggi.",
+      "trigger_type": "lokasi",
+      "trigger_value": "jembatan_arus"
+    },
+    {
+      "decision_id": 15,
+      "level_id": 5,
+      "scenario_text": "Tetangga lansia kesulitan keluar rumah saat air naik.",
+      "trigger_type": "lokasi",
+      "trigger_value": "rumah_tetangga"
+    },
+    {
+      "decision_id": 16,
+      "level_id": 6,
+      "scenario_text": "Hujan deras membuat jalan kota tergenang dengan cepat.",
+      "trigger_type": "kejadian",
+      "trigger_value": "air_masuk"
+    },
+    {
+      "decision_id": 17,
+      "level_id": 6,
+      "scenario_text": "Kabel listrik menjuntai ke genangan air di depanmu.",
+      "trigger_type": "lokasi",
+      "trigger_value": "tiang_listrik"
+    },
+    {
+      "decision_id": 18,
+      "level_id": 6,
+      "scenario_text": "Mobil mogok di genangan yang terus naik dengan penumpang di dalamnya.",
+      "trigger_type": "lokasi",
+      "trigger_value": "mobil_mogok"
+    },
+    {
+      "decision_id": 19,
+      "level_id": 7,
+      "scenario_text": "Malam hari, listrik padam dan air mulai naik. Kamu punya senter bila membawanya.",
+      "trigger_type": "kejadian",
+      "trigger_value": "air_masuk"
+    },
+    {
+      "decision_id": 20,
+      "level_id": 7,
+      "scenario_text": "Terdengar suara arus deras di jalur gelap menuju bukit.",
+      "trigger_type": "lokasi",
+      "trigger_value": "jalur_arus_malam"
+    },
+    {
+      "decision_id": 21,
+      "level_id": 7,
+      "scenario_text": "Sinyal ponsel terganggu. Kamu perlu memberi tahu keberadaanmu.",
+      "trigger_type": "lokasi",
+      "trigger_value": "titik_komunikasi"
+    }
+  ]
+}

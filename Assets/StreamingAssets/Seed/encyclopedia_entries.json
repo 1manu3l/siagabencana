@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "entry_id": 1,
+      "disaster_id": 1,
+      "title": "Gempa Bumi: Apa yang Terjadi?",
+      "content": "Gempa terjadi akibat pelepasan energi di dalam bumi. Di Indonesia, pertemuan lempeng membuat gempa sering terjadi. Kamu tidak bisa memprediksi waktunya, tetapi kamu bisa bersiap.",
+      "source": "BNPB, Buku Saku Tanggap Tangkal Bencana (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 2,
+      "disaster_id": 1,
+      "title": "Drop, Cover, Hold On",
+      "content": "Saat guncangan: merunduk (drop), berlindung di bawah meja kokoh atau lindungi kepala dan leher (cover), dan bertahan (hold on) sampai guncangan berhenti.",
+      "source": "BNPB, Buku Saku Tanggap Tangkal Bencana (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 3,
+      "disaster_id": 1,
+      "title": "Setelah Guncangan Berhenti",
+      "content": "Periksa diri dan sekitar, matikan listrik atau gas bila aman, keluar dengan tertib melewati tangga, dan menuju titik kumpul terbuka. Waspadai gempa susulan.",
+      "source": "BNPB, Buku Saku Tanggap Tangkal Bencana (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 4,
+      "disaster_id": 1,
+      "title": "Jangan Gunakan Lift",
+      "content": "Lift dapat berhenti atau terjebak saat gempa dan listrik padam. Gunakan tangga darurat.",
+      "source": "BNPB, Buku Saku Tanggap Tangkal Bencana (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 5,
+      "disaster_id": 1,
+      "title": "Menolong Kelompok Rentan",
+      "content": "Anak, lansia, ibu hamil, dan penyandang disabilitas membutuhkan bantuan. Dahulukan bila aman dan minta bantuan petugas atau orang lain.",
+      "source": "BNPB, Buku Saku Tanggap Tangkal Bencana (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 6,
+      "disaster_id": 2,
+      "title": "Banjir: Mengenali Tanda",
+      "content": "Hujan deras berkepanjangan, naiknya muka air sungai, dan air keruh adalah tanda bahaya. Ikuti peringatan dini dan evakuasi lebih awal.",
+      "source": "BNPB, panduan kesiapsiagaan banjir (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 7,
+      "disaster_id": 2,
+      "title": "Listrik dan Air Itu Berbahaya",
+      "content": "Matikan listrik dari MCB bila aman. Jauhi kabel dan peralatan listrik yang terendam air.",
+      "source": "BNPB, panduan kesiapsiagaan banjir (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 8,
+      "disaster_id": 2,
+      "title": "Arus Deras: Jangan Diterobos",
+      "content": "Arus air yang tampak tenang pun bisa menjatuhkan orang dewasa. Hindari berjalan di arus; cari jalur yang lebih tinggi. (perlu verifikasi angka kedalaman)",
+      "source": "BNPB, panduan kesiapsiagaan banjir (perlu diverifikasi ulang)"
+    },
+    {
+      "entry_id": 9,
+      "disaster_id": 2,
+      "title": "Tinggalkan Kendaraan Terendam",
+      "content": "Bila air naik di sekitar kendaraan, tinggalkan kendaraan dan menuju tempat tinggi.",
+      "source": "BNPB, panduan kesiapsiagaan banjir (perlu diverifikasi ulang)"
+    }
+  ]
+}

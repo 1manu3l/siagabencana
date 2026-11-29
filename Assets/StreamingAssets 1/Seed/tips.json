@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "level_id": 1,
+      "event_name": "level_start",
+      "delay_sec": 1,
+      "text": "Halo, aku Kak Siaga! Gerak dengan W A S D atau tombol panah."
+    },
+    {
+      "level_id": 1,
+      "event_name": "level_start",
+      "delay_sec": 6,
+      "text": "Tahan Shift untuk berlari. Stamina akan terkuras, jadi jangan berlebihan."
+    },
+    {
+      "level_id": 1,
+      "event_name": "level_start",
+      "delay_sec": 11,
+      "text": "Gempa akan segera datang. Saat terjadi, tahan C untuk berlindung. Dekati meja kokoh!"
+    },
+    {
+      "level_id": 1,
+      "event_name": "gempa_mulai",
+      "delay_sec": 0,
+      "text": "Tahan C: Drop, Cover, Hold On! Tetap berlindung sampai guncangan berhenti."
+    },
+    {
+      "level_id": 1,
+      "event_name": "gempa_berhenti",
+      "delay_sec": 1,
+      "text": "Guncangan berhenti. Tekan E di dekat saklar/katup untuk mematikan listrik/gas."
+    },
+    {
+      "level_id": 1,
+      "event_name": "aftershock",
+      "delay_sec": 0,
+      "text": "Gempa susulan! Segera berlindung lagi dengan menahan C."
+    },
+    {
+      "level_id": 2,
+      "event_name": "gempa_mulai",
+      "delay_sec": 0,
+      "text": "Berlindung di bawah meja dan lindungi kepala. Jauhi jendela!"
+    },
+    {
+      "level_id": 3,
+      "event_name": "gempa_berhenti",
+      "delay_sec": 1,
+      "text": "Waspadai kerumunan. Tidak semua orang menuju jalur yang benar. Tekan E untuk menenangkan dan mengajak."
+    },
+    {
+      "level_id": 4,
+      "event_name": "gempa_berhenti",
+      "delay_sec": 1,
+      "text": "Ingat: jangan pakai lift saat gempa. Gunakan tangga."
+    },
+    {
+      "level_id": 5,
+      "event_name": "air_masuk",
+      "delay_sec": 0,
+      "text": "Air naik! Matikan listrik dari MCB dengan E, lalu menuju tempat tinggi."
+    },
+    {
+      "level_id": 6,
+      "event_name": "air_masuk",
+      "delay_sec": 0,
+      "text": "Jauhi kabel listrik dan arus deras."
+    },
+    {
+      "level_id": 7,
+      "event_name": "air_masuk",
+      "delay_sec": 0,
+      "text": "Malam hari: tekan F menyalakan senter bila kamu membawanya."
+    }
+  ]
+}

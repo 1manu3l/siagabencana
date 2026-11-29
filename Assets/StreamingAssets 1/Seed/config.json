@@ -1,0 +1,36 @@
+{
+  "player": { "bagCapacity": 10, "walkSpeed": 3.4, "runSpeed": 5.6, "crouchSpeed": 1.3, "turnSpeed": 14, "hpMax": 100, "staminaMax": 100, "staminaDrain": 18, "staminaRegen": 14, "exhaustThreshold": 8, "exhaustSpeedMult": 0.55, "panicJitterDeg": 22, "interactRange": 2.2, "interactDelayMax": 0.6, "standHeight": 1.8, "crouchHeight": 1.0, "bagSlowPerWeight": 0.04, "coverRadius": 1.4 },
+  "panic": { "shakeGain": 7, "lowTimeGain": 2, "lowTimeFraction": 0.25, "floodKneeGain": 2, "npcInjuredBurst": 8, "wrongDecisionBurst": 15, "correctDecisionRelief": 10, "crouchDecay": 14, "idleDecay": 3, "calmNpcRelief": 8, "heartbeatThreshold": 60 },
+  "decision": { "slowScale": 0.3, "durationSec": 8, "defaultOptionText": "(Tidak bertindak)" },
+  "scoring": { "hpMultiplier": 2, "correctPoints": 50, "wrongPenalty": 30, "timeBonusMax": 60, "timeBonusFullFraction": 0.5, "utilityBonus": 15, "star1": 0.5, "star2": 0.75, "star3": 0.9 },
+  "difficulty": [
+    { "id": "mudah", "timeMult": 1.25, "damageMult": 0.6, "panicMult": 0.7, "aftershockMult": 0.7, "guideArrow": true, "safeMarker": true },
+    { "id": "normal", "timeMult": 1.0, "damageMult": 1.0, "panicMult": 1.0, "aftershockMult": 1.0, "guideArrow": false, "safeMarker": true },
+    { "id": "realistis", "timeMult": 0.85, "damageMult": 1.5, "panicMult": 1.4, "aftershockMult": 1.4, "guideArrow": false, "safeMarker": false }
+  ],
+  "quake": { "tierThresholds": [0.25, 0.55, 0.8], "peakIntensity": 1.0, "fallDamage": 14, "glassDamage": 10, "fallRadius": 1.6, "glassRadius": 1.5, "aftershockDuration": 4, "aftershockPeak": 0.5, "standStumbleMult": 0.6, "standDamageMult": 1.0, "crouchDamageMult": 0.5, "coverDamageMult": 0.0, "npcInjuryChance": 0.6 },
+  "flood": { "ankleDepth": 0.15, "kneeDepth": 0.5, "waistDepth": 1.0, "ankleMult": 0.9, "kneeMult": 0.6, "waistMult": 0.35, "currentPush": 2.6, "currentDamagePerSec": 6, "electricDamagePerSec": 14, "deepDamagePerSec": 3, "stages": 5, "baseWaterY": -0.3 },
+  "npc": { "baseSpeed": 3.0, "panicSpeedMult": 1.45, "followDistance": 1.3, "rescueGraceSec": 8, "calmAmount": 40, "panicInitialMin": 60, "panicInitialMax": 90, "panicIdleThreshold": 45, "selfEvacPanicThreshold": 30, "injuredFollowMult": 0.7 },
+  "itemEffects": [
+    { "itemId": 1, "type": "stamina_refill", "value": 60 },
+    { "itemId": 2, "type": "flashlight", "value": 1 },
+    { "itemId": 3, "type": "heal", "value": 25 },
+    { "itemId": 4, "type": "calm_bonus", "value": 15 },
+    { "itemId": 5, "type": "panic_gain_mult", "value": 0.85 },
+    { "itemId": 9, "type": "stamina_refill", "value": 40 },
+    { "itemId": 11, "type": "heal", "value": 10 }
+  ],
+  "badgeRules": [
+    { "badgeId": 1, "type": "chapter_complete", "arg": 1 },
+    { "badgeId": 2, "type": "chapter_complete", "arg": 2 },
+    { "badgeId": 3, "type": "chapter_complete", "arg": 3 },
+    { "badgeId": 4, "type": "perfect_bag", "arg": 0 },
+    { "badgeId": 5, "type": "rescue_all_levels", "arg": 3 },
+    { "badgeId": 6, "type": "calm_under_pressure", "arg": 30 },
+    { "badgeId": 7, "type": "all_three_stars", "arg": 0 }
+  ],
+  "assistedRescues": [ { "decisionId": 12, "npcTypeId": 5 } ],
+  "camera": { "pitch": 58, "distance": 15, "fov": 36, "follow": 6, "decisionFov": 30, "shakeScale": 0.35 },
+  "mvpLevelCount": 7,
+  "chapter2StarsRequired": 6
+}

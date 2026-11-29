@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "level_id": 1,
+      "disaster_id": 1,
+      "chapter_no": 1,
+      "level_no": 1,
+      "name": "Rumah Sendiri",
+      "time_limit_sec": 120,
+      "difficulty": 1,
+      "unlock_requirement": 0
+    },
+    {
+      "level_id": 2,
+      "disaster_id": 1,
+      "chapter_no": 1,
+      "level_no": 2,
+      "name": "Ruang Kelas",
+      "time_limit_sec": 150,
+      "difficulty": 2,
+      "unlock_requirement": 0
+    },
+    {
+      "level_id": 3,
+      "disaster_id": 1,
+      "chapter_no": 1,
+      "level_no": 3,
+      "name": "Pusat Perbelanjaan",
+      "time_limit_sec": 180,
+      "difficulty": 3,
+      "unlock_requirement": 0
+    },
+    {
+      "level_id": 4,
+      "disaster_id": 1,
+      "chapter_no": 1,
+      "level_no": 4,
+      "name": "Gedung Bertingkat",
+      "time_limit_sec": 210,
+      "difficulty": 3,
+      "unlock_requirement": 0
+    },
+    {
+      "level_id": 5,
+      "disaster_id": 2,
+      "chapter_no": 2,
+      "level_no": 5,
+      "name": "Perkampungan Tepi Sungai",
+      "time_limit_sec": 180,
+      "difficulty": 2,
+      "unlock_requirement": 6
+    },
+    {
+      "level_id": 6,
+      "disaster_id": 2,
+      "chapter_no": 2,
+      "level_no": 6,
+      "name": "Jalan Kota Saat Hujan Deras",
+      "time_limit_sec": 210,
+      "difficulty": 3,
+      "unlock_requirement": 6
+    },
+    {
+      "level_id": 7,
+      "disaster_id": 2,
+      "chapter_no": 2,
+      "level_no": 7,
+      "name": "Evakuasi Malam Hari",
+      "time_limit_sec": 240,
+      "difficulty": 4,
+      "unlock_requirement": 6
+    }
+  ]
+}

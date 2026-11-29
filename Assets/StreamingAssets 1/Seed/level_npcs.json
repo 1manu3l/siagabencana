@@ -1,0 +1,202 @@
+{
+  "items": [
+    {
+      "level_npc_id": 1,
+      "level_id": 1,
+      "npc_id": 2,
+      "spawn_position": "@kamar_anak"
+    },
+    {
+      "level_npc_id": 2,
+      "level_id": 2,
+      "npc_id": 1,
+      "spawn_position": "@guru"
+    },
+    {
+      "level_npc_id": 3,
+      "level_id": 2,
+      "npc_id": 1,
+      "spawn_position": "@meja_1"
+    },
+    {
+      "level_npc_id": 4,
+      "level_id": 2,
+      "npc_id": 1,
+      "spawn_position": "@meja_2"
+    },
+    {
+      "level_npc_id": 5,
+      "level_id": 2,
+      "npc_id": 1,
+      "spawn_position": "@meja_cedera"
+    },
+    {
+      "level_npc_id": 6,
+      "level_id": 3,
+      "npc_id": 1,
+      "spawn_position": "@toko_a"
+    },
+    {
+      "level_npc_id": 7,
+      "level_id": 3,
+      "npc_id": 1,
+      "spawn_position": "@toko_b"
+    },
+    {
+      "level_npc_id": 8,
+      "level_id": 3,
+      "npc_id": 1,
+      "spawn_position": "@pintu_utama_ramai"
+    },
+    {
+      "level_npc_id": 9,
+      "level_id": 3,
+      "npc_id": 1,
+      "spawn_position": "@pintu_utama_ramai2"
+    },
+    {
+      "level_npc_id": 10,
+      "level_id": 3,
+      "npc_id": 2,
+      "spawn_position": "@anak_hilang"
+    },
+    {
+      "level_npc_id": 11,
+      "level_id": 3,
+      "npc_id": 2,
+      "spawn_position": "@toko_c"
+    },
+    {
+      "level_npc_id": 12,
+      "level_id": 3,
+      "npc_id": 3,
+      "spawn_position": "@lorong_lansia"
+    },
+    {
+      "level_npc_id": 13,
+      "level_id": 3,
+      "npc_id": 4,
+      "spawn_position": "@eskalator"
+    },
+    {
+      "level_npc_id": 14,
+      "level_id": 3,
+      "npc_id": 5,
+      "spawn_position": "@kursi_roda"
+    },
+    {
+      "level_npc_id": 15,
+      "level_id": 4,
+      "npc_id": 1,
+      "spawn_position": "@kantor_a"
+    },
+    {
+      "level_npc_id": 16,
+      "level_id": 4,
+      "npc_id": 1,
+      "spawn_position": "@kantor_b"
+    },
+    {
+      "level_npc_id": 17,
+      "level_id": 4,
+      "npc_id": 1,
+      "spawn_position": "@lift_lobi"
+    },
+    {
+      "level_npc_id": 18,
+      "level_id": 4,
+      "npc_id": 3,
+      "spawn_position": "@kantor_lansia"
+    },
+    {
+      "level_npc_id": 19,
+      "level_id": 4,
+      "npc_id": 4,
+      "spawn_position": "@kantor_hamil"
+    },
+    {
+      "level_npc_id": 20,
+      "level_id": 4,
+      "npc_id": 5,
+      "spawn_position": "@area_tunggu_npc"
+    },
+    {
+      "level_npc_id": 21,
+      "level_id": 5,
+      "npc_id": 3,
+      "spawn_position": "@rumah_tetangga"
+    },
+    {
+      "level_npc_id": 22,
+      "level_id": 5,
+      "npc_id": 2,
+      "spawn_position": "@halaman_anak"
+    },
+    {
+      "level_npc_id": 23,
+      "level_id": 5,
+      "npc_id": 4,
+      "spawn_position": "@rumah_hamil"
+    },
+    {
+      "level_npc_id": 24,
+      "level_id": 5,
+      "npc_id": 1,
+      "spawn_position": "@warga_a"
+    },
+    {
+      "level_npc_id": 25,
+      "level_id": 6,
+      "npc_id": 1,
+      "spawn_position": "@trotoar_a"
+    },
+    {
+      "level_npc_id": 26,
+      "level_id": 6,
+      "npc_id": 2,
+      "spawn_position": "@halte"
+    },
+    {
+      "level_npc_id": 27,
+      "level_id": 6,
+      "npc_id": 3,
+      "spawn_position": "@mobil_mogok_npc"
+    },
+    {
+      "level_npc_id": 28,
+      "level_id": 6,
+      "npc_id": 1,
+      "spawn_position": "@trotoar_b"
+    },
+    {
+      "level_npc_id": 29,
+      "level_id": 7,
+      "npc_id": 3,
+      "spawn_position": "@rumah_tetangga"
+    },
+    {
+      "level_npc_id": 30,
+      "level_id": 7,
+      "npc_id": 2,
+      "spawn_position": "@halaman_anak"
+    },
+    {
+      "level_npc_id": 31,
+      "level_id": 7,
+      "npc_id": 4,
+      "spawn_position": "@rumah_hamil"
+    },
+    {
+      "level_npc_id": 32,
+      "level_id": 7,
+      "npc_id": 1,
+      "spawn_position": "@warga_a"
+    },
+    {
+      "level_npc_id": 33,
+      "level_id": 7,
+      "npc_id": 1,
+      "spawn_position": "@warga_b"
+    }
+  ]
+}

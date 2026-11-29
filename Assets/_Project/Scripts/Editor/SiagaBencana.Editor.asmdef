@@ -1,0 +1,3 @@
+{ "name": "SiagaBencana.Editor", "rootNamespace": "SiagaBencana.EditorTools",
+  "references": ["SiagaBencana.Core","SiagaBencana.Data","SiagaBencana.Gameplay","SiagaBencana.UI"],
+  "includePlatforms": ["Editor"], "excludePlatforms": [], "allowUnsafeCode": false, "autoReferenced": true }
