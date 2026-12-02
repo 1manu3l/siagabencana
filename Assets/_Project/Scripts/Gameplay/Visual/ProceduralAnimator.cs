@@ -9,6 +9,9 @@ namespace SiagaBencana.Gameplay
         public float Speed01, Panic01; public bool Crouch, Injured, Wave;
         private float _phase, _crouchLerp, _seed;
 
+        public float CrouchScale = 0.58f, CrouchLean = 18f;   // nilai default = NPC tidak berubah
+private float _cs = 0.58f, _cl = 18f;
+
         private void Awake() { _seed = Random.value * 10f; }
 
         private void Update()
@@ -26,9 +29,10 @@ namespace SiagaBencana.Gameplay
             if (_crouchLerp > 0.1f) armBase = Mathf.Lerp(armBase, -110f, _crouchLerp);
             Rig.LArm.localRotation = Quaternion.Euler(armBase != 0f ? armBase : -swing * 0.8f, 0, 0);
             Rig.RArm.localRotation = Quaternion.Euler(armBase != 0f ? armBase : swing * 0.8f, 0, 0);
-            float yScale = Mathf.Lerp(1f, 0.58f, _crouchLerp) + breathe;
-            Rig.Body.localScale = new Vector3(1f + _crouchLerp * 0.1f, yScale, 1f + _crouchLerp * 0.1f);
-            float lean = Injured ? 22f : (Speed01 > 0.6f ? 8f : 0f) + _crouchLerp * 18f;
+           _cs = Mathf.MoveTowards(_cs, CrouchScale, dt * 1.5f); _cl = Mathf.MoveTowards(_cl, CrouchLean, dt * 120f);
+float yScale = Mathf.Lerp(1f, _cs, _crouchLerp) + breathe;
+Rig.Body.localScale = new Vector3(1f + _crouchLerp * 0.1f, yScale, 1f + _crouchLerp * 0.1f);
+float lean = Injured ? 22f : (Speed01 > 0.6f ? 8f : 0f) + _crouchLerp * _cl;
             Rig.Body.localRotation = Quaternion.Euler(lean, 0, Injured ? 14f : 0f);
             if (Rig.Head != null) Rig.Head.localRotation = Quaternion.Euler(Panic01 > 0.5f ? Mathf.Sin(Time.time * 14f) * 6f : 0f, 0, 0);
             if (Rig.WheelL != null) { Rig.WheelL.Rotate(Speed01 * 400f * dt, 0, 0); Rig.WheelR.Rotate(Speed01 * 400f * dt, 0, 0); }

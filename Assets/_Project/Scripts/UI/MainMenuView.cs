@@ -56,7 +56,7 @@ namespace SiagaBencana.UI
         // ---------- komponen gambar ----------
 
         /// <summary>Isi sebuah rect menjadi "kartu stiker": bayangan keras, garis tepi tinta, tebal bibir bawah, lalu permukaan berwarna.</summary>
-        private static void BuildPlate(RectTransform root, Color face, float lip, float edge, bool shadow, out RectTransform faceRt)
+        public static void BuildPlate(RectTransform root, Color face, float lip, float edge, bool shadow, out RectTransform faceRt)
         {
             if (shadow)
             {

@@ -92,7 +92,7 @@ namespace SiagaBencana.Gameplay
     /// <summary>Volume perlindungan (kolong meja kokoh) untuk Drop, Cover, Hold On.</summary>
     public class CoverVolume : MonoBehaviour
     {
-        public Bounds Area;
+        public Bounds Area; public Collider Top;
         public static readonly List<CoverVolume> All = new List<CoverVolume>();
         private void OnEnable() { All.Add(this); }
         private void OnDisable() { All.Remove(this); }

@@ -10,7 +10,7 @@ namespace SiagaBencana.Core
         public float walkSpeed = 3.4f, runSpeed = 5.6f, crouchSpeed = 1.3f, turnSpeed = 14f, hpMax = 100f;
         public float staminaMax = 100f, staminaDrain = 18f, staminaRegen = 14f, exhaustThreshold = 8f, exhaustSpeedMult = 0.55f;
         public float panicJitterDeg = 22f, interactRange = 2.2f, interactDelayMax = 0.6f;
-        public int bagCapacity = 10; public float standHeight = 1.8f, crouchHeight = 1.0f, bagSlowPerWeight = 0.04f, coverRadius = 1.4f;
+        public int bagCapacity = 10; public float standHeight = 1.8f, crouchHeight = 0.5f, bagSlowPerWeight = 0.04f, coverRadius = 1.4f;
     }
     [Serializable] public class PanicCfg
     {

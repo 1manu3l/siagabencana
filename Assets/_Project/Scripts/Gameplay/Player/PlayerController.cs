@@ -53,7 +53,8 @@ namespace SiagaBencana.Gameplay
             float dt = Time.deltaTime;
 
             Vector2 mv = InputReader.Move();
-            IsCrouching = InputReader.Crouch();
+            IsCrouching = InputReader.Crouch() || (_cc.height < _cfg.player.standHeight - 0.05f && CeilingBlocked());
+            for (int i = 0; i < CoverVolume.All.Count; i++) { var tp = CoverVolume.All[i].Top; if (tp != null) Physics.IgnoreCollision(_cc, tp, IsCrouching); }
             bool want = mv.sqrMagnitude > 0.01f;
             IsRunning = want && InputReader.Run() && !IsCrouching && !Stats.Exhausted && Stats.Stamina > 0f;
             IsMoving = want;
@@ -88,6 +89,7 @@ namespace SiagaBencana.Gameplay
 
             float h = IsCrouching ? _cfg.player.crouchHeight : _cfg.player.standHeight;
             _cc.height = Mathf.MoveTowards(_cc.height, h, dt * 6f); _cc.center = new Vector3(0, _cc.height * 0.5f, 0);
+            _cc.radius = Mathf.MoveTowards(_cc.radius, IsCrouching ? 0.22f : 0.3f, dt * 2f);
 
             Stats.TickStamina(dt, IsRunning);
             float left = lm != null ? lm.TimeLeftFraction : 1f;
@@ -95,6 +97,7 @@ namespace SiagaBencana.Gameplay
 
             _anim.Speed01 = want ? (IsRunning ? 1f : 0.55f) : 0f;
             _anim.Crouch = IsCrouching; _anim.Panic01 = Stats.Panic01 > 0.7f ? 1f : 0f;
+            _anim.CrouchScale = IsCovered ? 0.36f : 0.58f; _anim.CrouchLean = IsCovered ? 40f : 18f;
             if (want && _cc.isGrounded)
             {
                 _stepDist += speed * dt;
@@ -137,6 +140,12 @@ namespace SiagaBencana.Gameplay
             }
             else Shader.SetGlobalVector("_SiagaFlashPos", Vector4.zero);
         }
+
+        private bool CeilingBlocked()
+{
+    Vector3 o = transform.position + Vector3.up * (_cc.height * 0.5f);
+    return Physics.Raycast(o, Vector3.up, _cfg.player.standHeight - _cc.height * 0.5f, ~0, QueryTriggerInteraction.Ignore);
+}
 
         public void SetFlashlight(bool on) { FlashlightOn = on; }
         private void OnDisable() { Shader.SetGlobalVector("_SiagaFlashPos", Vector4.zero); }

@@ -84,15 +84,16 @@ namespace SiagaBencana.Gameplay
         }
 
         // ---------- furnitur dan props ----------
-        public void Table(Vector3 pos, Vector2 size, float h, Color col, bool cover = true)
+                public void Table(Vector3 pos, Vector2 size, float h, Color col, bool cover = true)
         {
-            Box(pos + new Vector3(0, h - 0.04f, 0), new Vector3(size.x, 0.08f, size.y), col, 0.02f, true, null, "TableTop");
+            var top = Box(pos + new Vector3(0, h - 0.04f, 0), new Vector3(size.x, 0.08f, size.y), col, 0.02f, true, null, "TableTop");
             float lx = size.x * 0.5f - 0.06f, lz = size.y * 0.5f - 0.06f;
-            foreach (var sx in new[] { -1f, 1f }) foreach (var sz in new[] { -1f, 1f }) Box(pos + new Vector3(sx * lx, (h - 0.08f) * 0.5f, sz * lz), new Vector3(0.07f, h - 0.08f, 0.07f), Palette.DarkBrown, 0.01f, true, null, "Leg");
+            foreach (var sx in new[] { -1f, 1f }) foreach (var sz in new[] { -1f, 1f }) Box(pos + new Vector3(sx * lx, (h - 0.08f) * 0.5f, sz * lz), new Vector3(0.07f, h - 0.08f, 0.07f), Palette.DarkBrown, 0.01f, !cover, null, "Leg");
             if (cover)
             {
                 var go = new GameObject("Cover"); go.transform.SetParent(S, false);
                 var cv = go.AddComponent<CoverVolume>(); cv.Area = new Bounds(pos + new Vector3(0, h * 0.4f, 0), new Vector3(size.x - 0.1f, h * 0.8f, size.y - 0.1f));
+                cv.Top = top.GetComponent<Collider>();
             }
         }
 
